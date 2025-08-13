@@ -1,0 +1,19 @@
+
+nav {
+  background-color: #ffffff;
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+  text-decoration: none;
+  color: #4CAF50;
+  margin: 0 15px;
+  font-weight: bold;
+}
